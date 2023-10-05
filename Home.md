@@ -1,3 +1,7 @@
+# Intro slides
+
+Intro slides: https://slides.com/johanneskoester/praxisprojekt-rust-ws-2023-2024
+
 # Learning Rust
 
 We learn Rust via a combination of reading through the official Rust book and completing corresponding exercises.
