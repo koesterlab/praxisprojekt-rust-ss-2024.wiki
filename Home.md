@@ -5,13 +5,17 @@ Intro slides: https://slides.com/johanneskoester/praxisprojekt-rust-ws-2023-2024
 # Learning Rust
 
 We learn Rust via a combination of reading through the official Rust book and completing corresponding exercises.
+Use an editor of your choice to conduct the exercises. A very popular choice is [Visual Studio Code](https://code.visualstudio.com/).
 
-## Step 1: Setup
+## Step 1: Getting started with Rust
 
-Install rustlings as instructed [here](https://github.com/rust-lang/rustlings). Subsequently use an editor of your choice to conduct the exercises. A very popular choice is [Visual Studio Code](https://code.visualstudio.com/).
+1. Install Rust on your system as instructed in chapter [1.1](https://doc.rust-lang.org/book/ch01-01-installation.html) of the Rust book.
+2. Read through chapter [1.2](https://doc.rust-lang.org/book/ch01-02-hello-world.html) in the Rust book and conduct the presented exercises.
+3. Next, read through chapter [2](https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html) in the Rust book and conduct the presented exercises.
 
-## Step 2: Learn Rust
+## Step 2: Learn all central concepts of Rust
 
+Install rustlings as instructed [here](https://github.com/rust-lang/rustlings).
 Use `rustlings watch` as instructed on the rustlings page and run through the exercises step by step.
 Before each exercise, carefully read the corresponding book chapter as listed below:
 
