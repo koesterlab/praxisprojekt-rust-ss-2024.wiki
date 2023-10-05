@@ -1,0 +1,34 @@
+# Learning Rust
+
+We learn Rust via a combination of reading through the official Rust book and completing corresponding exercises.
+
+## Setup
+
+Install rustlings as instructed [here](https://github.com/rust-lang/rustlings).
+Use `rustlings watch` as instructed on the rustlings page and run through the exercises step by step.
+Before each exercise, carefully read the corresponding book chapter as listed below:
+
+| Exercise               | Book Chapter        |
+| ---------------------- | ------------------- |
+| variables              | [§3.1](https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html)                |
+| functions              | [§3.3](https://doc.rust-lang.org/book/ch03-03-how-functions-work.html)                |
+| if                     | [§3.5](https://doc.rust-lang.org/book/ch03-05-control-flow.html)                |
+| primitive_types        | [§3.2](https://doc.rust-lang.org/book/ch03-02-data-types.html), [§4.3](https://doc.rust-lang.org/book/ch04-03-slices.html)          |
+| vecs                   | [§8.1](https://doc.rust-lang.org/book/ch08-01-vectors.html)                |
+| move_semantics         | [§4.1](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html), [§4.2](https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html)              |
+| structs                | [§5.1](https://doc.rust-lang.org/book/ch05-01-defining-structs.html), [§5.3](https://doc.rust-lang.org/book/ch05-03-method-syntax.html)          |
+| enums                  | [§6](https://doc.rust-lang.org/book/ch06-00-enums.html), [§18.3](https://doc.rust-lang.org/book/ch18-03-pattern-syntax.html)           |
+| strings                | [§8.2](https://doc.rust-lang.org/book/ch08-02-strings.html)                |
+| modules                | [§7](https://doc.rust-lang.org/book/ch07-00-managing-growing-projects-with-packages-crates-and-modules.html)                  |
+| hashmaps               | [§8.3](https://doc.rust-lang.org/book/ch08-03-hash-maps.html)                |
+| options                | [§10.1](https://doc.rust-lang.org/book/ch10-01-syntax.html)               |
+| error_handling         | [§9](https://doc.rust-lang.org/book/ch09-00-error-handling.html)                  |
+| generics               | [§10](https://doc.rust-lang.org/book/ch10-00-generics.html),[§10.1](https://doc.rust-lang.org/book/ch10-01-syntax.html)                 |
+| traits                 | [§10.2](https://doc.rust-lang.org/book/ch10-02-traits.html)               |
+| tests                  | [§11.1](https://doc.rust-lang.org/book/ch11-01-writing-tests.html)               |
+| lifetimes              | [§10.3](https://doc.rust-lang.org/book/ch10-03-lifetime-syntax.html)               |
+| iterators              | [§13.2](https://doc.rust-lang.org/book/ch13-02-iterators.html),[§13.3](https://doc.rust-lang.org/book/ch13-03-improving-our-io-project.html),[§13.4](https://doc.rust-lang.org/book/ch13-04-performance.html)             |
+| threads                | [§16.1](https://doc.rust-lang.org/book/ch16-01-threads.html),[§16.2](https://doc.rust-lang.org/book/ch16-02-message-passing.html),[§16.3](https://doc.rust-lang.org/book/ch16-03-shared-state.html)             |
+| smart_pointers         | [§15](https://doc.rust-lang.org/book/ch15-00-smart-pointers.html), [§16.3](https://doc.rust-lang.org/book/ch16-03-shared-state.html)          |
+| macros                 | [§19.6](https://doc.rust-lang.org/book/ch19-06-macros.html)               |
+| clippy                 | [§21.4](https://doc.rust-lang.org/book/appendix-04-useful-development-tools.html)               |
