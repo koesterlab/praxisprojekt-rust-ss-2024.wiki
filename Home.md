@@ -1,4 +1,4 @@
-# Intro slides
+# General information
 
 Intro slides: https://slides.com/johanneskoester/praxisprojekt-rust-ws-2023-2024
 
