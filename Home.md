@@ -2,9 +2,12 @@
 
 We learn Rust via a combination of reading through the official Rust book and completing corresponding exercises.
 
-## Setup
+## Step 1: Setup
 
-Install rustlings as instructed [here](https://github.com/rust-lang/rustlings).
+Install rustlings as instructed [here](https://github.com/rust-lang/rustlings). Subsequently use an editor of your choice to conduct the exercises. A very popular choice is [Visual Studio Code](https://code.visualstudio.com/).
+
+## Step 2: Learn Rust
+
 Use `rustlings watch` as instructed on the rustlings page and run through the exercises step by step.
 Before each exercise, carefully read the corresponding book chapter as listed below:
 
@@ -32,3 +35,11 @@ Before each exercise, carefully read the corresponding book chapter as listed be
 | smart_pointers         | [§15](https://doc.rust-lang.org/book/ch15-00-smart-pointers.html), [§16.3](https://doc.rust-lang.org/book/ch16-03-shared-state.html)          |
 | macros                 | [§19.6](https://doc.rust-lang.org/book/ch19-06-macros.html)               |
 | clippy                 | [§21.4](https://doc.rust-lang.org/book/appendix-04-useful-development-tools.html)               |
+
+### Further examples
+
+Examples for all central concepts can be found [here](https://doc.rust-lang.org/stable/rust-by-example/). However, they don't replace the reading of the book chapters and the exercises.
+
+## Step 3: Learn best practices for Rust libraries
+
+Read through the guidelines for writing ergonomic and readable APIs [here](https://rust-lang.github.io/api-guidelines/about.html).
