@@ -44,6 +44,22 @@ Before each exercise, carefully read the corresponding book chapter as listed be
 | macros                 | [§19.6](https://doc.rust-lang.org/book/ch19-06-macros.html)               |
 | clippy                 | [§21.4](https://doc.rust-lang.org/book/appendix-04-useful-development-tools.html)               |
 
+### Additional exercises
+
+Once all above exercises have been solved and there is still time, the following additional exercises should be completed.
+They usually require more complex implementations and serve to deepen the things you have learned above. Complete as many of them as you can in the order listed here:
+
+* https://google.github.io/comprehensive-rust/exercises/day-1/implicit-conversions.html
+* https://google.github.io/comprehensive-rust/exercises/day-1/for-loops.html
+* https://google.github.io/comprehensive-rust/exercises/day-1/pattern-matching.html
+* https://google.github.io/comprehensive-rust/exercises/day-2/book-library.html
+* https://google.github.io/comprehensive-rust/exercises/day-3/points-polygons.html
+* https://google.github.io/comprehensive-rust/exercises/day-2/iterators-and-ownership.html
+* https://google.github.io/comprehensive-rust/exercises/day-2/health-statistics.html
+* https://google.github.io/comprehensive-rust/exercises/day-3/simple-gui.html
+* https://google.github.io/comprehensive-rust/exercises/day-2/strings-iterators.html
+* https://google.github.io/comprehensive-rust/exercises/day-1/luhn.html
+
 ### Further examples
 
 Examples for all central concepts can be found [here](https://doc.rust-lang.org/stable/rust-by-example/). However, they don't replace the reading of the book chapters and the exercises.
