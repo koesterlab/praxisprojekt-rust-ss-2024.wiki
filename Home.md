@@ -2,7 +2,7 @@
 
 Intro slides: https://slides.com/johanneskoester/praxisprojekt-rust-ws-2023-2024
 
-# Learning Rust
+# Phase 1.1: Learning Rust
 
 We learn Rust via a combination of reading through the official Rust book and completing corresponding exercises.
 Use an editor of your choice to conduct the exercises. A very popular choice is [Visual Studio Code](https://code.visualstudio.com/).
@@ -70,3 +70,7 @@ They usually require more complex implementations and serve to deepen the things
 * https://google.github.io/comprehensive-rust/exercises/day-3/simple-gui.html
 * https://google.github.io/comprehensive-rust/exercises/day-2/strings-iterators.html
 * https://google.github.io/comprehensive-rust/exercises/day-1/luhn.html
+
+# Phase 1.2: Preparing the wavelet matrix manuscript
+
+For the journal club (see slides), the manuscript [The Wavelet Matrix: An Efficient Wavelet Tree for Large Alphabets](https://users.dcc.uchile.cl/~gnavarro/ps/is14.pdf) has to be prepared carefully. In addition, section 5.3 of the manuscript [Wavelet trees for all](https://www.sciencedirect.com/science/article/pii/S1570866713000610) has to be prepared, which draws the link between the wavelet tree (or matrix) and graph representations.
