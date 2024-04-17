@@ -76,3 +76,12 @@ They usually require more complex implementations and serve to deepen the things
 # Phase 1.2: Preparing the wavelet matrix manuscript
 
 For the journal club (see slides), the manuscript [The Wavelet Matrix: An Efficient Wavelet Tree for Large Alphabets](https://users.dcc.uchile.cl/~gnavarro/ps/is14.pdf) has to be prepared carefully. In addition, section 5.3 of the manuscript [Wavelet trees for all](https://www.sciencedirect.com/science/article/pii/S1570866713000610) has to be prepared, which draws the link between the wavelet tree (or matrix) and graph representations.
+Required examples for the journal club (as visual as possible, in PDF format, either at the day on USB drive or before via email to Johannes Koester):
+* Wavelet-Tree-Strukture
+* Access operation on the wavelet tree
+* Rank operation on the wavelet tree
+* Select operation on the wavelet tree
+* Idea behind the wavelet matrix
+* How to represent a graph with a wavelet tree
+
+In case problems occur while trying to understand the concepts: plausibly explaining visually why a certain aspect was not understood is also an achievement.
