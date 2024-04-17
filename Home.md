@@ -17,7 +17,8 @@ Use an editor of your choice to conduct the exercises. A very popular choice is 
 
 Install rustlings as instructed [here](https://github.com/rust-lang/rustlings).
 Use `rustlings watch` as instructed on the rustlings page and run through the exercises step by step.
-Before each exercise, carefully read the corresponding book chapter as listed below:
+Before each exercise, carefully read the corresponding book chapter as listed below.
+**Note:** There is an [experimental version of the Rust book](https://rust-book.cs.brown.edu) which aims to further improve its readability by adding more visualizations, sometimes rephrasing stuff, and introducing little quizzes. If problems occur while trying to understand the official Rust book, this alternative version might help.
 
 | Exercise               | Book Chapter        |
 | ---------------------- | ------------------- |
