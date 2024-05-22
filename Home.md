@@ -93,7 +93,7 @@ In case problems occur while trying to understand the concepts: plausibly explai
 * Allow the addition and deletion of vertices and edges.
 * Allow modification of labels of existing edges and vertices.
 * Solve the challenge: how to efficiently use a wavelet tree (which is static) while still allowing edits to the graph topology (adding, removing vertices or edges)?
-* Implement classical graph algorithms like breadth-first-traversal, depth-first-traversal, spanning tree determination, shortest paths, min-cut, max-flow, etc. (as many as possible in time, but those are not mandatory)
+* Implement classical graph algorithms like breadth-first-search, depth-first-search, spanning tree determination, shortest paths, min-cut, max-flow, etc. (as many as possible in time, but those are not mandatory)
 * Properly document the API (doc comments including parameters and usage examples)
 * Have comprehensive unit and integration tests.
 * Use modern tooling like e.g. Github, Github Actions, Release automation, ...
