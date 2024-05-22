@@ -85,3 +85,18 @@ Required examples for the journal club (as visual as possible, in PDF format, ei
 * How to represent a graph with a wavelet tree
 
 In case problems occur while trying to understand the concepts: plausibly explaining visually why a certain aspect was not understood is also an achievement.
+
+# Phase 2: Library implementation
+
+* Use the [qwt](https://github.com/rossanoventurini/qwt) crate for the wavelet tree functionality (rank, select, access).
+* Implement a wavelet tree based representation of directed and undirected graphs with edge and vertex labels. Labels should be generic type parameters of the graph struct.
+* Allow the addition and deletion of vertices and edges.
+* Allow modification of labels of existing edges and vertices.
+* Solve the challenge: how to efficiently use a wavelet tree (which is static) while still allowing edits to the graph topology (adding, removing vertices or edges)?
+* Implement classical graph algorithms like spanning tree determination, shortest paths, min-cut, max-flow, etc.
+* Properly document the API (doc comments including parameters and usage examples)
+* Have comprehensive unit and integration tests.
+* Use modern tooling like e.g. Github, Github Actions, Release automation, ...
+* Have a reasonable development strategy (pull requests, code reviews, linting with clippy and cargo, ...)
+* Document (internally) your success and failure stories as well as design decisions for later reporting in the presentation phase
+
