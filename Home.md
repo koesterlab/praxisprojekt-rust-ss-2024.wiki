@@ -89,7 +89,7 @@ In case problems occur while trying to understand the concepts: plausibly explai
 # Phase 2: Library implementation
 
 * Use the [qwt](https://github.com/rossanoventurini/qwt) crate for the wavelet tree functionality (rank, select, access).
-* Implement a wavelet tree based representation of directed and undirected graphs with edge and vertex labels. Labels should be generic type parameters of the graph struct.
+* Implement a wavelet tree based representation of directed and undirected graphs with edge and vertex labels/weights. Labels/weigths should be generic type parameters of the graph struct.
 * Allow the addition and deletion of vertices and edges.
 * Allow modification of labels of existing edges and vertices.
 * Solve the challenge: how to efficiently use a wavelet tree (which is static) while still allowing edits to the graph topology (adding, removing vertices or edges)?
